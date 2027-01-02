@@ -3,23 +3,23 @@
 <rect width="820" height="340" rx="20" fill="#0f172a"/>
 <text x="32" y="42" font-size="15" fill="#e2e8f0" font-weight="700" letter-spacing="3">2027 PROGRESS</text>
 <circle cx="100" cy="124" r="56" fill="none" stroke="#1e293b" stroke-width="13"/>
-<circle cx="100" cy="124" r="56" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" pathLength="100" stroke-dasharray="0.27 100" transform="rotate(-90 100 124)"/>
-<text x="100" y="132" font-size="24" fill="#f8fafc" text-anchor="middle" font-weight="800">0.3%</text>
+<circle cx="100" cy="124" r="56" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" pathLength="100" stroke-dasharray="0.55 100" transform="rotate(-90 100 124)"/>
+<text x="100" y="132" font-size="24" fill="#f8fafc" text-anchor="middle" font-weight="800">0.5%</text>
 <rect x="196" y="84" width="138" height="80" rx="12" fill="#1e293b"/>
-<text x="210" y="122" font-size="24" fill="#f8fafc" font-weight="700">1</text>
+<text x="210" y="122" font-size="24" fill="#f8fafc" font-weight="700">2</text>
 <text x="210" y="147" font-size="13" fill="#94a3b8" >Days logged</text>
 <rect x="346" y="84" width="138" height="80" rx="12" fill="#1e293b"/>
-<text x="360" y="122" font-size="24" fill="#f8fafc" font-weight="700">364</text>
+<text x="360" y="122" font-size="24" fill="#f8fafc" font-weight="700">363</text>
 <text x="360" y="147" font-size="13" fill="#94a3b8" >Days remaining</text>
 <rect x="496" y="84" width="138" height="80" rx="12" fill="#1e293b"/>
-<text x="510" y="122" font-size="24" fill="#f8fafc" font-weight="700">1</text>
+<text x="510" y="122" font-size="24" fill="#f8fafc" font-weight="700">2</text>
 <text x="510" y="147" font-size="13" fill="#94a3b8" >Longest streak</text>
 <rect x="646" y="84" width="138" height="80" rx="12" fill="#1e293b"/>
-<text x="660" y="122" font-size="24" fill="#f8fafc" font-weight="700">Jan 01</text>
+<text x="660" y="122" font-size="24" fill="#f8fafc" font-weight="700">Jan 02</text>
 <text x="660" y="147" font-size="13" fill="#94a3b8" >Last entry</text>
 <text x="33.0" y="204" font-size="11" fill="#94a3b8" >Jan</text>
 <rect x="33.0" y="269.8" width="11" height="11" rx="3" fill="url(#g)"/>
-<rect x="33.0" y="284.0" width="11" height="11" rx="3" fill="#1e293b"/>
+<rect x="33.0" y="284.0" width="11" height="11" rx="3" fill="url(#g)"/>
 <rect x="33.0" y="298.2" width="11" height="11" rx="3" fill="#1e293b"/>
 <rect x="47.2" y="213.0" width="11" height="11" rx="3" fill="#1e293b"/>
 <rect x="47.2" y="227.2" width="11" height="11" rx="3" fill="#1e293b"/>
